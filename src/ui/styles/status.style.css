@@ -1,0 +1,10 @@
+/* ---------- Status ---------- */
+.status {
+  font-size: 14px;
+  color: #6b7280;
+}
+
+.status.active {
+  color: #dc2626;
+  font-weight: 600;
+}
