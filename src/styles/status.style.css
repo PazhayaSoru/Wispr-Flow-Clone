@@ -1,0 +1,9 @@
+.status {
+  font-size: 13px;
+  color: #6ee7b7;
+}
+
+.status.active {
+  color: #22c55e;
+  font-weight: 600;
+}

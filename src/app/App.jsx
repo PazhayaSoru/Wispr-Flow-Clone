@@ -1,8 +1,8 @@
 import { useRecorder } from "../hooks/useRecorder";
-import Controls from "../ui/components/Controls";
-import Transcript from "../ui/components/Transcript";
-import Status from "../ui/components/Status";
-import './App.css'
+import Controls from "../components/Controls";
+import Transcript from "../components/Transcript";
+import Status from "../components/Status";
+import '../styles/app.style.css'
 
 function App() {
   const {
